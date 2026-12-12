@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.0.3",
-  "previous": "1.0.2",
-  "publishedAt": "2026-12-12T21:07:48+08:00",
-  "notes": "测试更新提醒：验证发布新版后用户端能否弹出提示",
-  "zip": "tela-webui-1.0.3.zip",
-  "size": 2284472,
-  "sha256": "8409e26de570b5cbe326612eff8e65b97b63e9e408c7483747fbee289ad46709"
+  "version": "1.0.4",
+  "previous": "1.0.3",
+  "publishedAt": "2026-12-12T22:03:20+08:00",
+  "notes": "修复：更新后界面回退问题。包含布局撑满、提示词框加大、更新红点提示、更新源输入框隐藏、手动更新包排版等全部最新UI",
+  "zip": "tela-webui-1.0.4.zip",
+  "size": 2284957,
+  "sha256": "638a70eb8f94276be1afca6f79f94b491669532c024c8450f478e7604700ac3e"
 }
