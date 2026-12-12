@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.0.8",
-  "previous": "1.0.7",
-  "publishedAt": "2026-12-13T01:12:40+08:00",
-  "notes": "修复设置保存失败导致模型目录跳回默认（config.json 改原子写）；修复分镜md原片直出块报「需要参考视频」",
-  "zip": "tela-webui-1.0.8.zip",
-  "size": 2278608,
-  "sha256": "9133af05fd0340724a715fe59f418d8fe7d93d4d76374c7edeb70f7548b027f9"
+  "version": "1.0.9",
+  "previous": "1.0.8",
+  "publishedAt": "2026-12-13T01:18:51+08:00",
+  "notes": "完全自包含：ffmpeg/ffprobe强制用包内工具，不依赖目标电脑任何软件或环境变量；删除Python超分残留；修复设置保存跳回与分镜原片直出报错",
+  "zip": "tela-webui-1.0.9.zip",
+  "size": 2278987,
+  "sha256": "eb23df6c7880dd64f1fe34d0bfac02ea5ab02a61435f442b13b5ce2e4ef10804"
 }
