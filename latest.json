@@ -1,0 +1,10 @@
+{
+  "name": "tela-webui",
+  "version": "1.0.1",
+  "previous": "1.0.0",
+  "publishedAt": "2026-12-12T10:16:45+08:00",
+  "notes": "首个在线更新链路测试包。内容与 v1.0.0 一致，仅用于验证更新提醒、下载、校验与一键更新流程。",
+  "zip": "tela-webui-1.0.1.zip",
+  "size": 2284645,
+  "sha256": "abc204ed2ef733ee7a6f612c0220cd585eac5b56d9674115e180348790e5dfac"
+}
