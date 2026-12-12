@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.0.7",
-  "previous": "1.0.6",
-  "publishedAt": "2026-12-13T01:02:35+08:00",
-  "notes": "修复分镜md里原片直出块报错「原片直出需要参考视频」：已放参考视频时原片直出块无法裁剪的问题",
-  "zip": "tela-webui-1.0.7.zip",
-  "size": 2278445,
-  "sha256": "9c3fe91f7ca6e33f60650bcd9ddc27307ab8b5f3c0cc0435e87d0ca3ed9f9f68"
+  "version": "1.0.8",
+  "previous": "1.0.7",
+  "publishedAt": "2026-12-13T01:12:40+08:00",
+  "notes": "修复设置保存失败导致模型目录跳回默认（config.json 改原子写）；修复分镜md原片直出块报「需要参考视频」",
+  "zip": "tela-webui-1.0.8.zip",
+  "size": 2278608,
+  "sha256": "9133af05fd0340724a715fe59f418d8fe7d93d4d76374c7edeb70f7548b027f9"
 }
