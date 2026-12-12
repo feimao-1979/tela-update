@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.0.6",
-  "previous": "1.0.5",
-  "publishedAt": "2026-12-12T23:16:46+08:00",
-  "notes": "删除超分模块（其他电脑缺 Python 会报错）；生图分辨率加 3.0/4.0 档并隐藏时长；修复素材库视频导致的人物替换分镜时长误报",
-  "zip": "tela-webui-1.0.6.zip",
-  "size": 2277777,
-  "sha256": "03ff6b42fcacea5f90775bc3b48d2b67ab4d32280ed649dbef331521d66f77b7"
+  "version": "1.0.7",
+  "previous": "1.0.6",
+  "publishedAt": "2026-12-13T01:02:35+08:00",
+  "notes": "修复分镜md里原片直出块报错「原片直出需要参考视频」：已放参考视频时原片直出块无法裁剪的问题",
+  "zip": "tela-webui-1.0.7.zip",
+  "size": 2278445,
+  "sha256": "9c3fe91f7ca6e33f60650bcd9ddc27307ab8b5f3c0cc0435e87d0ca3ed9f9f68"
 }
