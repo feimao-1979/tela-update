@@ -1,10 +1,10 @@
 {
   "name": "tela-webui",
-  "version": "1.0.2",
-  "previous": "1.0.1",
-  "publishedAt": "2026-12-12T10:39:58+08:00",
-  "notes": "链路联调测试：验证自动发版流程，内容同 v1.0.0",
-  "zip": "tela-webui-1.0.2.zip",
+  "version": "1.0.3",
+  "previous": "1.0.2",
+  "publishedAt": "2026-12-12T21:07:48+08:00",
+  "notes": "测试更新提醒：验证发布新版后用户端能否弹出提示",
+  "zip": "tela-webui-1.0.3.zip",
   "size": 2284472,
-  "sha256": "fd66b233231890f82a6ae22e077589403d8ec05e96089e7a51ac605286b71511"
+  "sha256": "8409e26de570b5cbe326612eff8e65b97b63e9e408c7483747fbee289ad46709"
 }
